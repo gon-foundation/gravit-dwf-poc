@@ -9,3 +9,7 @@ Live on Solana Mainnet with full multi-chain support.
 
 **Prediction Markets 2.0**
 Kalshi tokenized positions → Verifiable basket collateral → Leveraged probability perpetuals → Quantum cross-market arbitrage → Multi-chain DeFi liquidity pools.
+
+## Re-run with verifier v0.9.0
+
+7 Dec 2026: `make test` passes (7 of 7), and `make run` and `make observe` reproduce the committed result files byte for byte.
